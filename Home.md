@@ -1,1 +1,2 @@
-Welcome to the springs wiki!
+> **JPA** : Java Persistence API
+
