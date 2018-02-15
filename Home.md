@@ -1,3 +1,2 @@
-> **JPA** : Java Persistence API
-
-> **JSP** : Java Server Page
+> ## HTTP
+* **HTTP** is the protocol that allows for sending documents back and forth on the web.
