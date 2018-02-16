@@ -3,7 +3,7 @@
 > ### REST vs RESTful
 * **REST** is an architectural style.
 
-* **RESTful** is an interpretation of it.
+* **RESTful** is a Web Service based on REST architecture. A RESTful web services define a URI (Uniform Resource Identifier), which provides resource representation such as JSON and a set of HTTP methods.
 > ### REST Operation uses HTTP methods
 * GET: Select/Read
 * POST: Insert/Create
@@ -44,3 +44,5 @@ Example:
 * **Protocol** is a set of rules that determines which messages can be exchanged, and which messages are appropriate replies to others.
 > ## API
 * **API (Application Programming Interface)** is a set of rules and mechanisms by which one application or component interacts with the otheres
+> ## Web Service
+* **Web Service** is a collection of open protocols and standard used for exchanging data between applications or systems.
