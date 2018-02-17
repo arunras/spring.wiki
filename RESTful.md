@@ -1,7 +1,7 @@
 > ## Resources
 * REST architecture treats every content as a **resource**. 
 * **Resource** in REST is similar to **Object** in OOP or **Entity** in Database.
-### Important points when design the format of RESTful Web Services
+> ### Important points when design the format of RESTful Web Services
 * **Understandability** — Both _Server_ and _Client_ should be understand each other
 * **Completeness** — Format should be able to represent a resource completely
 * **Linkability** — A resource can have a linkage to another
@@ -35,3 +35,18 @@
 * **Use lowercase letters** : it's a good practice to keep url in lower case letters only, even though URI is case-insensitive
 * **Maintain Backward Compatibility** : As Web Service is a public service, a URI once made public should always be available. In case, URI gets updated, redirect the older URI to a new URI using the HTTP Status code, 300.
 * **Use HTTP Verb** : always use HTTP Verb like GET, POST, and DELETE to do operations on the resource. It's not good to use operations name in the URI.
+
+> ## Methods
+* RESTful web service makes heavy uses of HTTP verbs to determine the operation to be carried out on the specified resource(s).
+
+| HTTP Method    | GET                                                         |
+|----------------|-------------------------------------------------------------|
+| URI            | http://localhost:8080/UserManagement/rest/UserService/users |
+| Operation      | Get list of users                                           |
+| Operation Type | Read Only                                                   |
+
+| HTTP Method    | DELETE                                                        |
+|----------------|---------------------------------------------------------------|
+| URI            | http://localhost:8080/UserManagement/rest/UserService/users/1 |
+| Operation      | Delete User with Id 1                                         |
+| Operation Type | Idempotent                                                    |
