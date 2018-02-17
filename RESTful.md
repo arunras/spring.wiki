@@ -23,3 +23,15 @@
 * **HTTP Version** : indicates HTTP version, i.e HTTP v1.1
 * **Response Header** : contains metadata for HTTP Response message as key-value pairs
 * **Response Body** : Response message _content_ or _resource_ representation
+
+> ## Addressing
+* **Addressing** refers to location a resource lying on the server. Each resource in REST architecture is identified by its **URI**
+```
+<protocol>://<service-name>/<ResourceType>/<ResourceID>
+```
+> ### Standard URI contructor
+* **User Plural Noun** : to define resources. i.e users to identify users as a resource
+* **Avoid using spaces** : use underscore (_) or hyphen (-) when using long resource name. i.e authorized_users
+* **Use lowercase letters** : it's a good practice to keep url in lower case letters only, even though URI is case-insensitive
+* **Maintain Backward Compatibility** : As Web Service is a public service, a URI once made public should always be available. In case, URI gets updated, redirect the older URI to a new URI using the HTTP Status code, 300.
+* **Use HTTP Verb** : always use HTTP Verb like GET, POST, and DELETE to do operations on the resource. It's not good to use operations name in the URI.
