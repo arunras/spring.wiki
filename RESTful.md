@@ -79,3 +79,18 @@
 | 3      | **no-cache/no-store :** Indicates that a resource is not cacheable.                                                           |
 | 4      | **max-age :** Indicates the caching is valid up to max-age in seconds. After this, client has to make another request.        |
 | 5      | **must-revalidate :** Indication to server to revalidate resource if max-age has passed.                                      |
+
+> # Security
+* RESTful Web Services work with HTTP URL Paths, it is very important to safeguard a RESTful Web Service in the same manner as a website is secured.
+> ### Best practices while designing a RESTful Web Service
+* **Validation** : Validate all inputs on the server. Protect your server against SQL or NoSQL injection attacks.
+
+* **Session Based Authentication** : Use session based authentication to authenticate a user whenever a request is made to a Web Service method.
+
+* **No Sensitive Data in the URL** : Never use username, password or session token in a URL, these values should be passed to Web Service via the POST method.
+
+* **Restriction on Method Execution** : Allow restricted use of methods like GET, POST and DELETE methods. The GET method should not be able to delete data.
+
+* **Validate Malformed XML/JSON** : Check for well-formed input passed to a web service method.
+
+* **Throw generic Error Messages** : A web service method should use HTTP error messages like 403 to show access forbidden, etc.
