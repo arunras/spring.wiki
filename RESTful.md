@@ -1,4 +1,4 @@
-> ## Resources
+> # Resources
 * REST architecture treats every content as a **resource**. 
 * **Resource** in REST is similar to **Object** in OOP or **Entity** in Database.
 > ### Important points when design the format of RESTful Web Services
@@ -6,7 +6,7 @@
 * **Completeness** — Format should be able to represent a resource completely
 * **Linkability** — A resource can have a linkage to another
 
-> ## Messages
+> # Messages
 * RESTful Web Services use HTTP Protocol as a medium to communicate between _client_ and _server_. 
 * A _client_ sends a **_message_** in form of an HTTP _Request_ and _server_ responds in the form of HTTP _response_. This technique is called **Messaging**
 * Messages contain _data_ and _metadata_
@@ -24,7 +24,7 @@
 * **Response Header** : contains metadata for HTTP Response message as key-value pairs
 * **Response Body** : Response message _content_ or _resource_ representation
 
-> ## Addressing
+> # Addressing
 * **Addressing** refers to location a resource lying on the server. Each resource in REST architecture is identified by its **URI**
 ```
 <protocol>://<service-name>/<ResourceType>/<ResourceID>
@@ -36,7 +36,7 @@
 * **Maintain Backward Compatibility** : As Web Service is a public service, a URI once made public should always be available. In case, URI gets updated, redirect the older URI to a new URI using the HTTP Status code, 300.
 * **Use HTTP Verb** : always use HTTP Verb like GET, POST, and DELETE to do operations on the resource. It's not good to use operations name in the URI.
 
-> ## Methods
+> # Methods
 * RESTful web service makes heavy uses of HTTP verbs to determine the operation to be carried out on the specified resource(s).
 
 | HTTP Method    | GET                                                         |
