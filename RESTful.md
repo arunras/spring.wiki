@@ -56,3 +56,16 @@
 * **PUT** and **DELETE** operations are idempotent means their result will always same no matter how many times these operations are invoked.
 
 * **PUT** and **POST** operation are nearly same with the difference lying only in the result where PUT operation is idempotent and POST operation can cause different result.
+
+> # Caching
+* **Caching** refers to storing the _server_ response in the _client_ itself, so that a client need not make a server request for the same resource again and again.
+
+* **Server response for client's caching configuration
+
+| Sr.No. | Header & Description                                        |
+|--------|-------------------------------------------------------------|
+| 1      | **Date** Date and Time of the resource when it was created. |
+| 2      |                                                             |
+| 3      |                                                             |
+| 4      |                                                             |
+| 5      |                                                             |
