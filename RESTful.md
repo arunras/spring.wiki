@@ -1,4 +1,4 @@
-> # Resources
+## Resources
 * REST architecture treats every content as a **resource**. 
 * **Resource** in REST is similar to **Object** in OOP or **Entity** in Database.
 > ### Important points when design the format of RESTful Web Services
